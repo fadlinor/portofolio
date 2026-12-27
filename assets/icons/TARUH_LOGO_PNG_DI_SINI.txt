@@ -1,0 +1,10 @@
+Letakkan file logo PNG di folder ini dengan nama persis:
+twitter.png
+instagram.png
+facebook.png
+linkedin.png
+tiktok.png
+gmail.png
+whatsapp.png
+
+Jika nama file berbeda, ubah properti icon pada array SOCIAL_LINKS di js/data.js.
